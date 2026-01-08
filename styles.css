@@ -92,10 +92,6 @@
     background-color: var(--green950);
     }
 
-    .vehicle-card__icon {
-    /* no special styles originally, but class preserved */
-    }
-
     .vehicle-card__category {
     font-size: 3.8rem;
     font-weight: 500;
@@ -184,3 +180,4 @@
             width: 100%;
         }
     }
+
